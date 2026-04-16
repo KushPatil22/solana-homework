@@ -1,3 +1,3 @@
 #Risein
 
-Solana native homework ve pratik 
+Solana native homework 
